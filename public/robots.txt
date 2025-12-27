@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zoey-dog-fashion-bf789832.zappy5.app/sitemap.xml
